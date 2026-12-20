@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Ecos de Acero — Descarga directa | Resonarium Arcanum</title>
+  <meta name="description" content="Descargá gratis Ecos de Acero (Crónicas del Clangor nº 1) de Pablo Tempone en EPUB o PDF, y escuchá la banda sonora oficial." />
+  <style>
+    :root {
+      --bg: #11100E;
+      --surface: #1A1713;
+      --surface-2: #221E19;
+      --border: rgba(197, 160, 89, 0.28);
+      --border-strong: rgba(197, 160, 89, 0.55);
+      --text: #F2EAD8;
+      --muted: #B8AE9A;
+      --gold: #C5A059;
+      --gold-hover: #D6B46E;
+      --bronze: #8C7245;
+      --ink-dark: #11100E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(140, 114, 69, 0.16) 0%, rgba(17, 16, 14, 0) 48%),
+        var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+
+    .brand {
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, rgba(28, 25, 21, 0.96) 0%, rgba(20, 18, 15, 0.98) 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--border);
+      background: rgba(197, 160, 89, 0.08);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.15;
+      letter-spacing: 0.02em;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .cover-wrap {
+      margin: 0 auto 22px;
+      max-width: 240px;
+    }
+
+    .cover-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+    }
+
+    .download-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 15px 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--ink-dark);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-hover);
+      border-color: var(--gold-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: #2C261F;
+      border-color: var(--gold);
+    }
+
+    .btn-meta {
+      font-weight: 400;
+      font-size: 0.78rem;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .helper {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .section {
+      margin-top: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .section h2 {
+      font-size: 1.2rem;
+      color: var(--gold);
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    .section p {
+      font-size: 0.96rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .link-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.92rem;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .link-row:hover {
+      border-color: var(--gold);
+      background: #28231D;
+    }
+
+    .link-row span.small {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    .link-arrow {
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .premise {
+      font-size: 0.95rem;
+      color: var(--text);
+      border-left: 2px solid var(--gold);
+      padding-left: 14px;
+      margin-top: 12px;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(197, 160, 89, 0.35);
+    }
+
+    footer a:hover {
+      border-bottom-color: var(--gold);
+    }
+
+    @media (min-width: 560px) {
+      .container {
+        padding-top: 40px;
+      }
+
+      .hero-card {
+        padding: 32px 28px;
+      }
+
+      h1 {
+        font-size: 2.35rem;
+      }
+
+      .link-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">Resonarium Arcanum · Crónicas del Clangor</div>
+
+    <section class="hero-card">
+      <div class="badge">Ejemplar digital gratuito · Sin registro externo</div>
+      <h1>Ecos de Acero</h1>
+      <p class="subtitle">Crónicas del Clangor nº 1 · Pablo Tempone</p>
+
+      <div class="cover-wrap">
+        <img src="./cover.jpg" alt="Portada de Ecos de Acero — Crónicas del Clangor nº 1 de Pablo Tempone" />
+      </div>
+
+      <div class="download-stack">
+        <a class="btn btn-primary" href="./Ecos-de-Acero-Pablo-Tempone.epub" download="Ecos-de-Acero-Pablo-Tempone.epub">
+          Descargar EPUB
+          <span class="btn-meta">Kindle · Apple Books · Kobo · Lectores (~0,8 MB)</span>
+        </a>
+
+        <a class="btn btn-secondary" href="./Ecos-de-Acero-Pablo-Tempone.pdf" download="Ecos-de-Acero-Pablo-Tempone.pdf">
+          Descargar PDF
+          <span class="btn-meta">Para leer directo en el celular o computadora (~1,5 MB)</span>
+        </a>
+      </div>
+
+      <p class="helper">Descarga directa en un solo toque. Si usás Kindle, podés enviar el archivo EPUB desde «Send to Kindle».</p>
+    </section>
+
+    <section class="section">
+      <h2>Banda Sonora Oficial</h2>
+      <p>
+        En <strong>Argentus</strong>, la realidad física se sostiene sobre un zumbido continuo de 50 Hz. Leé los capítulos con auriculares escuchando el álbum conceptual oficial de <em>Ecos de Acero</em> (10 temas).
+      </p>
+      <a class="link-row" href="https://suno.com/album/a6e1767d-d983-4e18-9374-57f49e70568e" target="_blank" rel="noopener noreferrer">
+        <div>
+          <strong>Escuchar álbum en Suno</strong>
+          <span class="small">Chronicles of Clangor I: Echoes of Steel</span>
+        </div>
+        <span class="link-arrow">→</span>
+      </a>
+      <p class="premise">
+        «La materia es una mentira piadosa. Lo que tocas no es sólido; es simplemente una onda vibrando lo suficientemente rápido para fingir consistencia.»
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Amazon y Continuación de la Saga</h2>
+      <p>
+        ¿Preferís leer desde tu biblioteca de Amazon o ya querés seguir con el segundo libro de la trilogía?
+      </p>
+      <div class="link-grid">
+        <a class="link-row" href="https://www.amazon.com/Pablo-Tempone-ebook/dp/B0GDYVG4RJ" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>Ecos de Acero (Libro 1)</strong>
+            <span class="small">Ver en Amazon Kindle</span>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+
+        <a class="link-row" href="https://www.amazon.com/Pablo-Tempone-ebook/dp/B0GZW6XK66" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>La Fe Rota (Libro 2)</strong>
+            <span class="small">Ver en Amazon Kindle</span>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+
+        <a class="link-row" href="https://books2read.com/u/38oOZr" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>La Fe Rota (Otras tiendas)</strong>
+            <span class="small">Apple Books · Kobo · Wide</span>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+
+        <a class="link-row" href="https://www.amazon.com/stores/author/B0GGLXTLLS/allbooks" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>Tienda de Autor</strong>
+            <span class="small">Catálogo completo en Amazon</span>
+          </div>
+          <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Seguí el universo de Argentus en <a href="https://www.instagram.com/resonarium_arcanum/" target="_blank" rel="noopener noreferrer">@resonarium_arcanum</a></p>
+      <p>© Resonarium Arcanum · Pablo Tempone · <a href="./privacidad.html">Política de privacidad</a></p>
+    </footer>
+  </main>
+</body>
+</html>
